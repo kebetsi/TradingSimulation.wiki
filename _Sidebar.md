@@ -1,7 +1,7 @@
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Components][components]
+* [Use cases][usecases]
 
 [home]: https://github.com/kebetsi/TradingSimulation/wiki
-[techdocs]: https://github.com/kebetsi/TradingSimulation/wiki/Components
-[usermanual]: https://github.com/kebetsi/TradingSimulation/wiki/Use-Cases
+[components]: https://github.com/kebetsi/TradingSimulation/wiki/Components
+[usecases]: https://github.com/kebetsi/TradingSimulation/wiki/Use-Cases
