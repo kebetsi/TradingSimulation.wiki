@@ -1,0 +1,6 @@
+- explain how to implement one
+- the builder
+- the edges
+- run
+- stop
+- example
