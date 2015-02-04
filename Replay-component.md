@@ -1,0 +1,1 @@
+To back-test strategies on a particular set of data, the Replay module is used to load data from a persistor and forward it to other components with a certain time compression factor.
