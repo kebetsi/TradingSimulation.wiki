@@ -1,5 +1,3 @@
-#Introduction
-
 TradingSimulation is a framework for back-testing trading strategies, designed in a modular fashion. It was intended for usage in two main configurations Live and Replay. In Live mode, market data is fetched from external APIs. In Replay mode, past data is used as input to the system.
 [maybe add something about tweets and bitcoin and Kunal's project]
 
