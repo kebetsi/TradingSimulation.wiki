@@ -1,8 +1,9 @@
 * [Home][home]
-* [Components][components]
-* [Market Simulator][marketsim]
 * [Fetchers][fetchers]
 * [Replay][replay]
+* [Traders and Indicators][traders]
+* [Market Simulator][marketsim]
+* [Components][components]
 * [Use cases][usecases]
 * [How to run][howto]
 
@@ -13,3 +14,4 @@
 [usecases]: https://github.com/kebetsi/TradingSimulation/wiki/Use-Cases
 [replay]: https://github.com/kebetsi/TradingSimulation/wiki/Replay-component
 [howto]: https://github.com/kebetsi/TradingSimulation/wiki/How-to-run
+[traders]: https://github.com/kebetsi/TradingSimulation/wiki/Traders-and-Indicators
