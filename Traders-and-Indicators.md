@@ -1,0 +1,1 @@
+here we present the various traders implemented in the framework
