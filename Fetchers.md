@@ -14,9 +14,8 @@ abstract class PullFetch[T] extends Fetch[T] {
 
 The fetcher is then used as a [PullFetchComponent](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/component/fetch/Fetch.scala#L23) constructor parameter.
 
-A push
-
 ```scala
+implicit val builder = new ComponentBuilder("btceSystem")
 val btceTransactionPullFetcher = new BtceTransactionPullFetcher
 val btceTransactionFetcher =
   builder.createRef(Props(classOf[PullFetchComponent[Transaction]],
@@ -26,6 +25,6 @@ val btceTransactionFetcher =
 ##Twitter Fetcher
 The Twitter fetcher was imported from the previous project and adapted to the framework’s API. It uses the [twitter4j](http://twitter4j.org/en/) library to fetch Tweets in a push approach. The filter is the following list of hashtags: ”bitcoin”, ”cryptocurrency”, ”btc”, ”bitcoins”. When receiving a tweet, it is classified by a manually trained Naive Bayes classifier.
 
-This example in [TwitterFlowTesterWithStorage](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/example/TwitterFlowTesterWithStorage.scala) shows how to setup a system to print live Tweets and store them in a Persistor.
+The example in [TwitterFlowTesterWithStorage](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/example/TwitterFlowTesterWithStorage.scala) shows how to setup a system to print live Tweets and store them in a Persistor.
 
 
