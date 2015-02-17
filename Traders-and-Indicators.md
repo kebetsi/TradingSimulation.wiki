@@ -1,1 +1,1 @@
-here we present the various traders implemented in the framework
+The project contains multiple traders implementations, they are used to test the market simulator and experiment new strategies. They receive Order, Transaction or indicator data from the fetchers, the BackLoop or the indicator genera- tors and send an order to the exchange when certain conditions are met.
