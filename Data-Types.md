@@ -1,4 +1,4 @@
-The different data types that are exchanged in the system are defined in the [Messages.scala](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/data/Messages.scala) file.
+The different data types that are sent in the system are defined in the [Messages.scala](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/data/Messages.scala) file, they all inherit the **Streamable** trait.
 
 ####Transactions
 Transactions represent an order execution, it can store the buyer's and seller's information if available.
