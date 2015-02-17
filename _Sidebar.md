@@ -4,10 +4,12 @@
 * [Traders and Indicators][traders]
 * [Market Simulator][marketsim]
 * [Persistors][pers]
+* [Data Types][data]
 * [Components][components]
 * [Use cases][usecases]
 * [How to run][howto]
 
+[data]: https://github.com/kebetsi/TradingSimulation/wiki/Data-Types
 [pers]: https://github.com/kebetsi/TradingSimulation/wiki/Persistors
 [home]: https://github.com/kebetsi/TradingSimulation/wiki
 [components]: https://github.com/kebetsi/TradingSimulation/wiki/Components
