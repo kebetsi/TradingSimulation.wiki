@@ -14,6 +14,6 @@
 [marketsim]: https://github.com/kebetsi/TradingSimulation/wiki/Market-Simulator
 [fetchers]: https://github.com/kebetsi/TradingSimulation/wiki/Fetchers
 [usecases]: https://github.com/kebetsi/TradingSimulation/wiki/Use-Cases
-[replay]: https://github.com/kebetsi/TradingSimulation/wiki/Replay-component
+[replay]: https://github.com/kebetsi/TradingSimulation/wiki/Replay
 [howto]: https://github.com/kebetsi/TradingSimulation/wiki/How-to-run
 [traders]: https://github.com/kebetsi/TradingSimulation/wiki/Traders-and-Indicators
