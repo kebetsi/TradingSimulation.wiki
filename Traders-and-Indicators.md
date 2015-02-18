@@ -8,12 +8,14 @@ The [Simple trader](https://github.com/kebetsi/TradingSimulation/blob/master/src
 ####SOBI Trader
 The [Static Order Book Imbalance (SOBI) trader](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/traders/SobiTrader.scala) maintains a copy of the MarketSimulator’s order books using delta orders and periodically checks a condition on the spread of a certain amount of bids and asks to produce an order. At each period, the trader computes the volume-weighted average price of the top of a certain amount of quartiles of the bid and ask order books _bi_ and _si_. Then it applies the following algorithm to decide if an order is sent:
 
+![SOBI algorithm](https://github.com/kebetsi/TradingSimulation/blob/master/wiki/figures/sobi.png)
 
 the SOBI constructor parameters are the amount of quartiles, the theta constant, the order volume V, the price deta P and the condition verification frequency.
 
 ####VWAP Trader
 The [Volume-Weighted Average Price (VWAP) trader](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/traders/TransactionVwapTrader.scala) generates orders periodically when a certain condition is met. During each period, it stores the transaction prices. At the end of the period, a typical price multiplied by the sum of the transactions volume (TPV) is computed. This value is added to the cumulative TPV and divided by the cumulative volume to produce the VWAP.
 
+![VWAP](https://github.com/kebetsi/TradingSimulation/blob/master/wiki/figures/vwap.png)
 
 If the trading price is greater than the VWAP, a market ask order is sent to the MarketSimulator, otherwise a market bid order is sent.
 
