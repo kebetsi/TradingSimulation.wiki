@@ -27,8 +27,10 @@ The [Double envelope trader](https://github.com/kebetsi/TradingSimulation/blob/m
 
 ###Indicators
 
-Many trading strategies rely on indicators instead of raw transactions prices or order books data. The project contains moving average indicators which take Open-High-Low-Close (OHLC) values as input. The OhlcIndicator generates OHLC values for a tick size in milliseconds passed in the constructor. If there are no transactions for a given time frame, an OHLC with all values set to the previous close value is generated.
-The MaIndicator superclass takes a period size in the constructor which cor- responds to the amount of OHLCs it uses to compute the moving average. The project contains a simple moving average and a exponentially weighted moving average implementations defined in the SmaIndicator and EmaIndicator classes. To implement a moving average, a class needs to extends MaIndicator and override the computeMa() method.
+Many trading strategies rely on indicators instead of raw transactions prices or order books data. The project contains moving average indicators which take Open-High-Low-Close (OHLC) values as input. The [OHLC Indicator](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/indicators/OhlcIndicator.scala) generates OHLC values for a tick size in milliseconds passed in the constructor. If there are no transactions for a given time frame, an OHLC with all values set to the previous close value is generated.
+The [MaIndicator](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/indicators/MaIndicator.scala) superclass takes a period size in the constructor which corresponds to the amount of OHLCs it uses to compute the moving average. The project contains a simple moving average and a exponentially weighted moving average implementations defined in the [SmaIndicator](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/indicators/SmaIndicator.scala) and [EmaIndicator](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/indicators/EmaIndicator.scala) classes. To implement a moving average, a class needs to extends MaIndicator and override the **computeMa()** method.
+
+The example below is the implementation of the EMA indicator:
 
 ```scala
 case class EMA(override val value: Double, override val period: Int)
@@ -41,6 +43,6 @@ class EmaIndicator(val period: Int) extends MaIndicator(period) {
     previousEma = (alpha * values.head.close) +
             previousEma * (1 - alpha)
     EMA(previousEma, period)
-} }
+}}
 ```
 
