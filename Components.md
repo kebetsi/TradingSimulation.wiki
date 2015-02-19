@@ -4,18 +4,19 @@ The framework is designed in a modular fashion on top of akka's [Actor](http://d
 
 
 ```scala
-    class BackLoop (marketId: Long, p: Persistance[Transaction]) extends Component {
-      override def receiver = {
-        case t: Transaction => {
-          send(t)
-          p.save(t) }
-        case la: LimitAskOrder => send(la)
-        case lb: LimitBidOrder => send(lb)
-        case d:  DelOrder      => send(d)
-    } }
+class BackLoop (marketId: Long, p: Persistance[Transaction]) extends Component {
+  override def receiver = {
+    case t: Transaction => {
+      send(t)
+      p.save(t) }
+    case la: LimitAskOrder => send(la)
+    case lb: LimitBidOrder => send(lb)
+    case d:  DelOrder      => send(d)
+}}
 ```
 
 - explain how to implement one
+- send methods
 - the builder
 - the edges
 - run
