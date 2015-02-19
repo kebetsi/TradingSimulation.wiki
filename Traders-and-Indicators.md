@@ -25,6 +25,9 @@ The [Double Crossover trader](https://github.com/kebetsi/TradingSimulation/blob/
 ####Double Envelope Trader
 The [Double envelope trader](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/traders/DoubleEnvelopeTrader.scala) monitors the data from a single moving average. It computes two values that are each slightly above and below the actual MA by a factor alpha. When the current price crosses the upper bound, a market ask order is sent to the MarketSimulator. When the current price falls below the lower bound, a market bid order is sent to the Marketsimulator. This trader’s constructor parameters are the order volume and the alpha factor.
 
+####Arbitrageur
+The [Arbitrageur](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/traders/Arbitrageur.scala#L7) receives Transactions and OHLC data from multiple Exchanges and computes their price differences. When a certain price difference has been reached between markets, the Arbitrageur sends a market ask order to the one with the lowest price and a market bid order to the one with the highest price.
+
 ###Indicators
 
 Many trading strategies rely on indicators instead of raw transactions prices or order books data. The project contains moving average indicators which take Open-High-Low-Close (OHLC) values as input. The [OHLC Indicator](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/indicators/OhlcIndicator.scala) generates OHLC values for a tick size in milliseconds passed in the constructor. If there are no transactions for a given time frame, an OHLC with all values set to the previous close value is generated.
