@@ -1,5 +1,3 @@
-##Components
-
 The framework is designed in a modular fashion on top of akka's [Actor](http://doc.akka.io/docs/akka/snapshot/scala/actors.html) definition, each block must extend the [Component](https://github.com/kebetsi/TradingSimulation/blob/master/src/main/scala/ch/epfl/ts/component/Component.scala#L58) class. Component subclasses must implement the **receiver()** method which describes the processing done when receiving a message, similar to an Actor's **receive()** method.<br>
 Here is an example of the BackLoop component which receives Transactions and delta Orders from the MarketSimulator and sends them on all the outgoing edges that were defined in the use case:
 
