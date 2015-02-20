@@ -10,7 +10,7 @@ This example is implemented in the [ReplayOrdersLoop.scala](https://github.com/k
 * A Double Crossover trader uses the data of both moving averages in its decision strategy and a Double Envelope trader generates orders from the data of the longer moving average.
 * A RevenueCompute is also plugged on the MarketSimulator’s output and displays each trader’s performance.
 
-![replayExample](https://github.com/kebetsi/TradingSimulation/blob/master/wiki/figures/replayTradersUseCase.png)
+![replayExample](https://github.com/kebetsi/TradingSimulation/blob/master/wiki/figures/useCaseReplayTraders.png)
 
 ###Live Mode with Arbitrageur
 
