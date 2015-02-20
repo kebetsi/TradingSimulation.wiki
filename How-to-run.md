@@ -1,1 +1,0 @@
-To compile and run the various use cases, [sbt](http://www.scala-sbt.org/) is used.
