@@ -1,4 +1,4 @@
-The git repository contains example code in the [example](https://github.com/kebetsi/TradingSimulation/tree/master/src/main/scala/ch/epfl/ts/example) package to give users a hindsight on how the framework can be used. I will present two complex use cases in Live and Replay mode.
+The git repository contains example code in the [example](https://github.com/kebetsi/TradingSimulation/tree/master/src/main/scala/ch/epfl/ts/example) package to give users a hindsight on how the framework can be used. Two complex use cases in Live and Replay mode are presented here.
 
 ###Replay Mode with multiple traders
 
