@@ -20,6 +20,33 @@ Each order volume is a random value v = i ∗ 10(i = 1, ..., 10) and the limit o
 
 First, orders are generated or loaded, depending on which set is used. An OrderFeeder component is used to send the orders to the MarketSimulator. It appends a LastOrder to the end of the list which will be used by the MarketSimulator to know it has processed all the orders. Before, starting to send the orders to the MarketSimulator, it sends the current time to a TimeCounter Component. When the MarketSimulator receives the LastOrder it sends the current time and the books size to the TimeCounter which computes the time and prints the data in the console.
 
+### Results
+
+Here are the results when run on a Mac OSX 10.9,Intel i-7 Quad Core 2.3 GHz processor, 16 GB DDR3 and SSD Hard Drive. These numbers are the average of 5 runs.
+
+#### Generated orders
+
+| OrdersCount   | time (ms)     |
+|:-------------:|:-------------:|
+| 50k           | 317.2         |
+| 100k          | 447           |
+| 150k          | 583.4         |
+| 200k          | 654.6         |
+| 250k          | 700.4         |
+| 500k          | 1552.2        |
+
+#### finance.csv orders
+
+| OrdersCount   | time (ms)     |
+|:-------------:|:-------------:|
+| 50k           | 326.6         |
+| 100k          | 481.2         |
+| 150k          | 566.8         |
+| 200k          | 725.2         |
+| 250k          | 797.2         |
+| 500k          | 1358.8        |
+| 1M            | 2277.6        |
+
 ## Trader Reaction time
 
 
