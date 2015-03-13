@@ -58,6 +58,6 @@ The start counter signal is sent by the OrderFeeder to the TimeCounter immediate
 
 | setup                         | time (ms)     |
 |:----------------------------- |:-------------:|
-| with BackLoop                 | 326.6         |
-| with BackLoop (no persistor)  | 481.2         |
-| without BackLoop              | 566.8         |
+| with BackLoop                 | 2.8           |
+| with BackLoop (no persistor)  | 2.8           |
+| without BackLoop              | 4.2           |
